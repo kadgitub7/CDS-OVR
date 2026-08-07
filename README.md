@@ -42,11 +42,11 @@ Open `reproduce_results.ipynb` in Jupyter and run the cells. The notebook is spl
 | 5 | Table 6 - all 8 protocols (binary + multiclass) | ~90 min |
 | 6 | Figures - confusion matrix, per-class AUC, accuracy trace | instant |
 | 7 | Tables 7-8 - stratified evaluation + significance testing | ~60 min |
-| 8 | Table 9 - component ablation study | ~6 hrs |
+| 8 | Table 9 - component ablation study (11 tests) | ~8 hrs |
 | 9 | Table 10 - computational cost and memory | ~5 min |
 | 10 | Figure - PAC trajectory example | ~5 min |
 
-Total runtime for all sections is roughly 9 hours on a modern laptop. Sections can be run independently, except sections 4 and 6 which depend on earlier results being in memory.
+Total runtime for all sections is roughly 11 hours on a modern laptop. Sections can be run independently, except sections 4 and 6 which depend on earlier results being in memory.
 
 ## Algorithm Overview
 
